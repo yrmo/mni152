@@ -2,6 +2,7 @@ License notices for the NIfTI volumes in this repository.
 
 icbm_avg_152_t1_tal_lin.nii
 icbm_avg_152_t2_tal_lin.nii
+icbm_avg_152_pd_tal_lin.nii
 Source: https://nist.mni.mcgill.ca/icbm-152lin/
 
 Copyright (C) 1993–2009 Louis Collins, McConnell Brain Imaging Centre,
@@ -18,8 +19,10 @@ package.
 
 mni_icbm152_t1_tal_nlin_asym_09c.nii
 mni_icbm152_t2_tal_nlin_asym_09c.nii
+mni_icbm152_pd_tal_nlin_asym_09c.nii
 mni_icbm152_t1_tal_nlin_asym_09b_hires.nii
 mni_icbm152_t2_tal_nlin_asym_09b_hires.nii
+mni_icbm152_pd_tal_nlin_asym_09b_hires.nii
 mni152.nii
 mni152.nii is a low-resolution derivative of the ICBM 152 nonlinear
 atlases, 2009.

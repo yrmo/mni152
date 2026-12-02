@@ -46,10 +46,13 @@ ROOT = Path(__file__).resolve().parent
 PATH = ROOT / "mni152.nii"
 # PATH = ROOT / "icbm_avg_152_t1_tal_lin.nii"
 # PATH = ROOT / "icbm_avg_152_t2_tal_lin.nii"
+# PATH = ROOT / "icbm_avg_152_pd_tal_lin.nii"
 # PATH = ROOT / "mni_icbm152_t1_tal_nlin_asym_09c.nii"
 # PATH = ROOT / "mni_icbm152_t2_tal_nlin_asym_09c.nii"
+# PATH = ROOT / "mni_icbm152_pd_tal_nlin_asym_09c.nii"
 # PATH = ROOT / "mni_icbm152_t1_tal_nlin_asym_09b_hires.nii"
 # PATH = ROOT / "mni_icbm152_t2_tal_nlin_asym_09b_hires.nii"
+# PATH = ROOT / "mni_icbm152_pd_tal_nlin_asym_09b_hires.nii"
 
 PLANES = (
     ("Sagittal", 0, "#c44747"),
