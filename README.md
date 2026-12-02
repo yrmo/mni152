@@ -31,6 +31,4 @@ python mni152.py [-h] [nii]
 - `[nii]` — optional `.nii` or `.nii.gz` path. Defaults to the uncommented `PATH` in `mni152.py`.
 - `[-h]` — show the usage and exit.
 
-**Asymmetry**, in the title bar, starts off. Turning it on colors each slice by the volume minus its left–right mirror after an 8 mm blur. Red means this side is brighter than the voxel across the midline. The line under the file name is left minus right for the hemisphere, the frontal lobe, the occipital lobe, and the lateral fissure. On the ICBM asymmetric T1 the frontal number is negative and the occipital number is positive: a right frontal petalia and a left occipital petalia. The linear T2 and the 2009c T2 show that same frontal and occipital pattern. On the 2009c T2 the lateral-fissure number is positive, because fluid is bright on T2.
-
 ![](mni152.nii.png)
